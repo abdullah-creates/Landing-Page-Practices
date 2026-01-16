@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+    <title>Document</title>
+    <style>
+        @font-face {
+            font-family: montserrat;
+            src: url(fonts/Montserrat/Montserrat-VariableFont_wght.ttf);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: montserrat;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+        }
+
+        .main {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-1 {
+            height: 70vw;
+            width: 100vw;
+            /* background-color: #ff9500; */
+        }
+
+        .nav>img {
+            display: flex;
+            left: 2vw;
+            position: relative;
+            height: 7vw;
+            width: 14vw;
+        }
+
+        .nav>.nav-mid {
+            display: flex;
+            align-items: center;
+            position: relative;
+            justify-content: center;
+            bottom: 5vw;
+            gap: 2vw;
+            left: 7vw;
+        }
+
+        .nav-mid>a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #000;
+        }
+
+        .search>input {
+            display: flex;
+            position: relative;
+            left: 15vw;
+            height: 3vw;
+            width: 13.5vw;
+            border: 1px solid #dada;
+            border-radius: 5px;
+            text-transform: uppercase;
+            padding-left: 0.5vw;
+        }
+
+        .mid {
+            display: flex;
+            position: relative;
+            height: 90vw;
+            /* background-color: aqua; */
+        }
+
+        .text {
+            margin-top: 3vw;
+            margin-left: 6vw;
+            position: relative;
+            /* background-color: chartreuse; */
+        }
+
+        .text>h1 {
+            font-size: 5.5vw;
+            line-height: 5.8vw;
+            font-weight: 600;
+        }
+
+        .text>p {
+            display: flex;
+            position: relative;
+            font-size: 1.5vw;
+            align-items: center;
+        }
+
+        .images>img {
+            height: 55vw;
+            width: 55vw;
+        }
+
+        .buttons {
+            margin-top: 2vw;
+        }
+
+        .buttons>i {}
+
+        .buttons>.button-1 {
+            width: 11vw;
+            height: 3.1vw;
+            font-size: 1.2vw;
+            border: none;
+            border-radius: 5px;
+            margin-right: 1vw;
+            font-weight: 500;
+            background-color: #8873EF;
+        }
+
+        .buttons>.button-2 {
+            width: 11vw;
+            height: 3.1vw;
+            font-size: 1.2vw;
+            border: none;
+            border-radius: 5px;
+            font-weight: 500;
+        }
+
+        .page-2 {
+            position: relative;
+            height: 70vw;
+            width: 100vw;
+            background-color: #FCDA69;
+            display: flex;
+            flex-wrap: inherit;
+        }
+
+        .page-2>.left {
+            width: 100%;
+            position: relative;
+            /* background-color: #8873EF; */
+            padding-top: 8vw;
+            padding-left: 5vw;
+        }
+
+        .left>h1 {
+            font-size: 5vw;
+        }
+
+        .left>p {
+            font-size: 1.2vw;
+            padding-left: 2.5vw;
+            margin-top: 3vw;
+        }
+
+        .left>.img-2 {
+            display: flex;
+            position: relative;
+            top: 12vw;
+            height: 15vw;
+        }
+
+        .page-2>.right {
+            width: 100%;
+            display: flex;
+            position: relative;
+            /* background-color: #2508b9; */
+        }
+
+        .right>.box-1 {
+            position: relative;
+            /* display: flex; */
+            border-top: 2px solid #000;
+            border-width: 3.5px;
+            margin-top: 10vw;
+        }
+
+        .box-1>.circle {
+            border: none solid #000;
+            width: 2.5vw;
+            height: 2.5vw;
+            border-radius: 50%;
+            background-color: #8873EF;
+            display: flex;
+            position: relative;
+            left: 12vw;
+            bottom: 2vw;
+        }
+
+        .box-1>h4,
+        .box-2>h4,
+        .box-3>h4 {
+            display: flex;
+            position: relative;
+            top: 2vw;
+        }
+
+        .box-2>.circle {
+            border: none solid #000;
+            width: 2.5vw;
+            height: 2.5vw;
+            border-radius: 50%;
+            background-color: #8873EF;
+            display: flex;
+            position: relative;
+            left: 12vw;
+            bottom: 2vw;
+        }
+
+        .box-3>.circle {
+            border: none solid #000;
+            width: 2.5vw;
+            height: 2.5vw;
+            border-radius: 50%;
+            background-color: #8873EF;
+            display: flex;
+            position: relative;
+            left: 12vw;
+            bottom: 2vw;
+        }
+
+        .circle>i {
+            left: 0.5vw;
+            display: flex;
+            position: relative;
+            top: 0.4vw;
+            font-size: 1.5vw;
+            color: #ffff;
+            cursor: pointer;
+        }
+
+        .box-1>h2,
+        .box-2>h2,
+        .box-3>h2 {
+            font-size: 2.2vw;
+            left: 5vw;
+            display: flex;
+            position: relative;
+        }
+
+        .box-1>p,
+        .box-2>p,
+        .box-3>p {
+            margin-top: 3vw;
+        }
+
+        .right>.box-2 {
+            position: relative;
+            /* display: flex; */
+            border-top: 2px solid #000;
+            border-width: 3.5px;
+            top: 26vw;
+            right: 12.9vw;
+        }
+
+        .right>.box-3 {
+            position: relative;
+            /* display: flex; */
+            border-top: 2px solid #000;
+            border-width: 3.5px;
+            top: 42vw;
+            right: 29.9vw;
+        }
+
+        .page-3 {
+            height: 70vw;
+            width: 100vw;
+            background-color: slateblue;
+        }
+
+        .page-3>.heading-1 {
+            font-size: 3vw;
+            display: flex;
+            position: relative;
+            padding-top: 6vw;
+            left: 4vw;
+        }
+
+        .pr-1 {
+            position: relative;
+            margin-top: 6vw;
+            left: 5vw;
+        }
+
+        .landing-image>img {
+            margin-top: 2vw;
+            height: 25vw;
+            width: 28vw;
+        }
+
+        .landing-image-1>img {
+            top: 9vw;
+            height: 25vw;
+            width: 28vw;
+            display: flex;
+            position: relative;
+            right: 15vw;
+        }
+
+        .landing-image-2>img {
+            top: 9vw;
+            height: 25vw;
+            width: 28vw;
+            display: flex;
+            position: relative;
+            right: 24vw;
+        }
+
+        .sub-heading-1>h3,
+        .sub-heading-2>h3 {
+            font-size: 1.8vw;
+        }
+
+        .sub-heading-3>h3 {
+            font-size: 1.8vw;
+            display: flex;
+            position: relative;
+            right: 5.5vw;
+        }
+
+        .sub-heading-1>p,
+        .sub-heading-2>p {
+            font-size: 1vw;
+            margin-top: 1vw;
+        }
+
+        .sub-heading-3>p {
+            font-size: 1vw;
+            margin-top: 1vw;
+            display: flex;
+            position: relative;
+            right: 5.5vw;
+        }
+
+        .pr-2 {
+            display: flex;
+            position: relative;
+            left: 36.5vw;
+            bottom: 39.5vw;
+        }
+
+        .pr-3 {
+            display: flex;
+            position: relative;
+            left: 74vw;
+            bottom: 70.5vw;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="page-1" id="about">
+            <div class="nav">
+                <img src="images/nav.png" alt="logo-image" title="logo" />
+                <div class="nav-mid">
+                    <a href="#about">ABOUT</a>
+                    <a href="#services">SERVICES</a>
+                    <a href="#portfolio">PORTFOLIO</a>
+                    <a href="#">CONTACT</a>
+                    <div class="search">
+                        <input type="search" name="search" placeholder="search" />
+                    </div>
+                </div>
+                <div class="mid">
+                    <div class="text">
+                        <h1>We have<br />Design<br />Experience</h1><br /><br />
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium corporis voluptatibus
+                            quod labore voluptas dignissimos! Ratione vel cupiditate mollitia illo!</p>
+                        <div class="buttons">
+                            <button class="button-1">LET'S TALK <i class="ri-telegram-2-line"></i></button>
+                            <button class="button-2">PORTFOLIO <i class="ri-arrow-right-up-line"></i></button>
+                        </div>
+                    </div>
+                    <div class="images">
+                        <img src="images/img.png" alt="portfolio-image" title="portfolio" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-2" id="services">
+            <div class="left">
+                <h1>Services I<br />Offer</h1>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.<br /> Reprehenderit corporis fuga sed, nam
+                    praesentium enim?<br /> Natus qui ipsa eaque earum? Lorem ipsum dolor sit amet<br /> consectetur
+                    adipisicing
+                    elit. Ullam, totam.</p>
+                <div class="img-2">
+                    <img src="images/stamp.png" alt="stamp-img" title="stamp" />
+                </div>
+            </div>
+            <div class="right">
+                <div class="box-1">
+                    <h4>01/</h4>
+                    <h2>WEB UI/UX<br />Design</h2>
+                    <p>Explore</p>
+                    <div class="circle"><i class="ri-arrow-right-up-line"></i></div>
+                </div>
+                <div class="box-2">
+                    <h4>02/</h4>
+                    <h2>Mobile App UI/<br />UX Design</h2>
+                    <p>Explore</p>
+                    <div class="circle"><i class="ri-arrow-right-up-line"></i></div>
+                </div>
+                <div class="box-3">
+                    <h4>03/</h4>
+                    <h2>DASHBOARD &<br />SAAS Design</h2>
+                    <p>Explore</p>
+                    <div class="circle"><i class="ri-arrow-right-up-line"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-3" id="portfolio">
+            <div class="heading-1">
+                <h2>Latest<br />Projects</h2>
+            </div>
+            <div class="pr-1">
+                <div class="sub-heading-1">
+                    <h3>Plantshop Landing<br />Page Design</h3>
+                    <p>Web/Landing Page</p>
+                </div>
+                <div class="landing-image">
+                    <img src="https://www.w3schools.com/w3css/img_temp_band.jpg" alt="landing-image" />
+                </div>
+            </div>
+            <div class="pr-2">
+                <div class="sub-heading-2">
+                    <h3>VPS Hosting<br />Website Design</h3>
+                    <p>Web/Multipage Page</p>
+                </div>
+                <div class="landing-image-1">
+                    <img src="https://www.w3schools.com/w3css/img_temp_architect.jpg" alt="landing-image" />
+                </div>
+            </div>
+
+            <div class="pr-3">
+                <div class="sub-heading-3">
+                    <h3>Book Landing Page<br />Design</h3>
+                    <p>Web/Landing Page</p>
+                </div>
+                <div class="landing-image-2">
+                    <img src="https://www.w3schools.com/w3css/img_temp_food_blog.jpg" alt="landing-image" />
+                </div>
+                <div class="stampp">
+                    <img src="images/stamp-1.png" alt="stamp-img" title="stamp" />
+                </div>
+                
+            </div>
+        </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+        }
+
+        .main {
+            height: 100%;
+            width: 100%;
+            position: relative;
+        }
+
+        .nav {
+            height: 100px;
+            width: 100%;
+            /* background-color: red; */
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 1.0vw;
+            padding: 0 3vw;
+        }
+
+        .nav-part2 {
+            display: flex;
+            gap: 4vw;
+            
+        }
+
+        .nav-part2 h3{
+            font-weight: 1.1vw;
+            margin-top: 0.7vw;
+        }
+
+        .nav-part2 button{
+            padding: 0.9vw 1.4vw;
+            font-size: 1vw;
+            font-weight: 600;
+            border-radius: 5px;
+            border: none;
+            background-color: #FF644D;
+            color: whitesmoke;
+        }
+
+        .content {
+            height: calc(100% - 100px);
+            width: 100%;
+            display: flex;
+            border-top: 1px solid #dadada;
+        }
+
+        .left {
+            height: 100%;
+            width: 55%;
+            /* background-color: blue; */
+        }
+
+        .left h2 {
+            padding: 4vw 4vw;
+            margin-top: 2vw;
+            font-size: 3.5vw;
+        }
+
+        .left p{
+            padding: 1vw 3.8vw;
+            font-size: 1.2vw;
+            font-weight: 700;
+        }
+
+        .left button{
+            padding: 1.2vw 1.3vw;
+            margin-top: 2vw;
+            margin-left: 3.9vw;
+            font-size: 1.2vw;
+            font-weight: 700;
+            border-radius: 5px;
+            border: none;
+            color: whitesmoke;
+            background-color: #8CBBE5;
+        }
+
+        span {
+            color: #FF644D;
+        }
+
+        .right {
+            height: 100%;
+            width: 45%;
+            /* background-color: blueviolet; */
+        }
+        .right img{
+            height: 100%;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="nav">
+            <h2>Logo</h2>
+            <div class="nav-part2">
+                <h3>Store</h3>
+                <h3>Courses</h3>
+                <h3>Career</h3>
+                <h3>Blog</h3>
+                <h3>Account</h3>
+                <button>Sign In</button>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="left">
+                <h2>I am <span>Abdullah Ahmed</span> and I am a professional <span>Full-Stack</span> developer.</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Architecto dolorum rem tempore doloremque
+                    reiciendis accusantium cum consectetur exercitationem illum molestiae sequi, nemo qui, tenetur totam.</p>
+                    <button>Explore Now</button>
+            </div>
+            <div class="right">
+                <img src="coding.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

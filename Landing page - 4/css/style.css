@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.container {
+    height: 100%;
+    width: 100%;
+    background-color: #D5D2D0;
+    border: 6px solid #000;
+    display: flex;
+    justify-content: center;
+}
+
+.part-1 {
+    height: 100%;
+    width: 26%;
+    /* background-color: #f5deb3; */
+    /* border: 2px solid #000; */
+}
+
+.part-2 {
+    height: 100%;
+    width: 67%;
+    background-color: #ffa500;
+    /* border: 2px solid #000; */
+    background-image: url(https://cdn.pixabay.com/photo/2017/11/05/15/44/man-2920911_1280.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.over-lay {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(56, 56, 48, 0.509);
+}
+
+.part-3 {
+    height: 100%;
+    width: 7%;
+    /* background-color: #dda0dd; */
+    /* border: 2px solid #000; */
+}
+
+.text-div {
+    height: 300px;
+    position: absolute;
+    /* background-color: rebeccapurple; */
+    left: 7%;
+    top: 50%;
+    transform: translate(0, -50%);
+}
+
+.text-div>h1 {
+    font-size: 95px;
+    letter-spacing: 5px;
+    font-family: monument;
+    font-weight: 800;
+    line-height: 78px;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.small-img-div {
+    height: 400px;
+    width: 300px;
+    position: absolute;
+    background-color: #ffa500;
+    top: 50%;
+    right: 5%;
+    transform: translate(0, -50%);
+    background-image: url(https://cdn.pixabay.com/photo/2020/01/07/23/01/sketch-4748895_1280.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.vertical-text {
+    position: absolute;
+    transform: rotate(90deg);
+    right: -56%;
+    top: -7%;
+    transform-origin: 0% 0%;
+    /* background-color: red; */
+}
+
+.vertical-text>h1 {
+    font-size: 60px;
+    font-weight: 900;
+    font-family: monument;
+    color: transparent;
+    -webkit-text-stroke: 2px;
+    -webkit-text-stroke-color: #fff;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+
+}
+
+.nav {
+    position: absolute;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 350px;
+    left: 7%;
+    top: 5%;
+}
+
+.nav img {
+    height: 60px;
+}
+
+.nav h5 {
+    font-size: 20px;
+}

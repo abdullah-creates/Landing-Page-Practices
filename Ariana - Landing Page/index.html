@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,body{
+            height: 100%;
+            width: 100%;
+        }
+
+        .main{
+            height: 100%;
+            width: 100%;
+            position: relative;
+            font-family: sans-serif;
+        }
+
+        .nav{
+            height: 80px;
+            width: 100%;
+            /* background-color: firebrick; */
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 3.5vw;
+        }
+        .nav img{
+            height: 110px;
+            width: 110px;
+        }
+
+        .nav-part2{
+            display: flex;
+            gap: 3vw;
+            cursor: pointer;
+        }
+
+        .nav-part2 h4:hover{
+            color: rgb(255, 166, 0);
+        }
+
+        .content{
+            height: calc(100% - 80px);
+            width: 100%;
+            display: flex;
+            /* background-color: burlywood; */
+            background-image: url(Images\ 2/bg.jpg);
+            background-size: cover;
+            background-position: 100%;
+        }
+
+        .left{
+            height: 100%;
+            width: 55%;
+            /* background-color: aqua; */
+            padding-left: 4vw;
+
+        }
+
+        .left h3{
+            margin-top: 12vw;
+            font-size: 1.5vw;
+        }
+
+        .left h2{
+            font-size: 4vw;
+            font-weight: 700;
+        }
+
+        .left p{
+            font-size: 1.4vw;
+            font-weight: 700;
+        }
+
+        .left button{
+            margin-top: 1.5vw;
+            padding: 0.7vw 1.5vw 0.7vw 1.5vw;
+            background-color: #000000d4;
+            color: #fff;
+            font-size: 1.2vw;
+            font-weight: 500;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .left button:hover{
+            background-color: rgb(255, 166, 0);
+        }
+
+        span{
+            color: rgb(255, 166, 0);
+        }
+
+        .right{
+            height: 100%;
+            width: 45%;
+            /* background-color: chartreuse; */
+        }
+
+        .right img{
+            height: 100%;
+            width: 100%;
+        }
+
+        .images {
+            display: flex;
+            gap: 3vw;
+            margin-top: 2vw;
+        }
+
+        .fb img{
+            height: 32px;
+            width: 32px;
+            margin-top: 1vw;
+        }
+
+        .inst img{
+            height: 32px;
+            width: 32px;
+            margin-top: 1vw;
+        }
+
+        .x img{
+            height: 32px;
+            width: 32px;
+            margin-top: 1vw;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="nav">
+            <img src="Images 2/logo.png" alt="">
+            <div class="nav-part2">
+                <h4>HOME</h4>
+                <h4>ABOUT</h4>
+                <h4>SKILLS</h4>
+                <h4>MY WORK</h4>
+                <h4>CONTACT</h4>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="left">
+            <h3>Hi, I'm <span>Ariana</span>.</h3>
+            <h2><span>W</span>EB <span>D</span>ESIGNER</h2>
+            <p>Web designer and developer from Karachi, Pakistan. I create <br />websites to do busiess do better <br />online.</p>
+            <button>Hire Me</button>
+
+            <div class="images">
+                <div class="fb">
+                <a href="https://www.facebook.com" target="_blank"><img src="Images/facebook.png" alt="facebook icon" title="facebook" /></a>
+            </div>
+
+            <div class="inst">
+                <a href="https://www.instagram.com" target="_blank"><img src="Images/instagram.png" alt="instagram icon" title="instagram"/></a>
+            </div>
+
+            <div class="x">
+                <a href="https://www.x.com" target="_blank"><img src="Images/twitter.png" alt="twitter-x icon" title="twitter-x"/></a>
+            </div>
+            </div>
+        </div>
+
+        <div class="right">
+            <img src="Images 2/girl.png" alt="">
+        </div>
+        </div>
+
+    </div>
+    
+</body>
+</html>
